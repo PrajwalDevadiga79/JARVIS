@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secret keys
+.env
+backend/env.py
+
+# Face authentication data
+backend/auth/samples/
+backend/auth/trainer/
+dataset/
+
+# Database files
+*.db
+
+# IDE files
+.vscode/
+.idea/
+
+# System files
+.DS_Store
